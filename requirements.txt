@@ -1,0 +1,8 @@
+fastapi==0.124.4
+uvicorn[standard]==0.41.0
+crewai==1.9.3
+edge-tts==7.2.7
+python-dotenv==1.1.1
+httpx==0.28.1
+pydantic==2.11.10
+litellm
